@@ -1,0 +1,18 @@
+preprocess,model,mae,rmse,time,feature_set,reduction,best_params
+none,ridge,318.19,518.37,,basic,none,none
+none,ridge,781.05,1101.52,,basic,pca95,none
+standard,ridge,316.07,518.57,,basic,rf_sfm,none
+none,ridge,318.19,518.37,,basic,top20,none
+yeo_john,elastic,5380.13,6747.09,14.2,env100,none,none
+none,elastic,6093.04,7742.89,3637.2,env100,rf_sfm,none
+yeo_john,elastic,5385.8,6745.92,8.0,env100,top20,none
+yeo_john,elastic,5329.81,6682.69,41.9,env50,none,none
+yeo_john,ridge,5387.49,6724.99,4.1,env50,top20,none
+none,elastic,319.95,517.6,,feat50,none,none
+none,elastic,313.92,515.72,,feat50,rf_sfm,none
+none,elastic,318.89,515.94,,feat50,top20,none
+robust,gbr,4944.67,6183.95,,lagTemp,none,none
+yeo_john,elastic,5201.03,6391.69,,lagTemp,pca95,none
+robust,gbr,4966.99,6234.97,,lagTemp,rf_sfm,none
+robust,gbr,4944.67,6183.95,,lagTemp,top20,none
+robust,elastic,5017.0,6291.0,3.4,raw,none,"{'alpha': 0.06425830257362923, 'l1_ratio': 0.1493692279963183}"

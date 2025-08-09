@@ -1,0 +1,820 @@
+preprocess,model,mae,rmse,time,feature_set,reduction,best_params
+yeo_john,elastic,5320.0,6660.0,3.7,raw,none,none
+yeo_john,ridge,5321.0,6661.0,0.4,raw,none,none
+yeo_john,lasso,5322.0,6661.0,3.7,raw,none,none
+robust,mlp,5365.0,6726.0,498.9,raw,none,none
+robust,elastic,5384.0,6722.0,0.2,raw,none,none
+standard,elastic,5389.0,6727.0,0.2,raw,none,none
+robust,ridge,5390.0,6727.0,0.1,raw,none,none
+standard,ridge,5390.0,6728.0,0.0,raw,none,none
+robust,lasso,5390.0,6728.0,0.2,raw,none,none
+standard,lasso,5390.0,6728.0,0.2,raw,none,none
+none,lasso,5390.0,6728.0,0.2,raw,none,none
+none,ridge,5390.0,6728.0,0.0,raw,none,none
+none,elastic,5391.0,6728.0,0.2,raw,none,none
+quantile,elastic,5426.0,6765.0,0.4,raw,none,none
+quantile,mlp,5427.0,6898.0,394.2,raw,none,none
+quantile,ridge,5427.0,6766.0,0.2,raw,none,none
+quantile,lasso,5427.0,6766.0,0.4,raw,none,none
+yeo_john,mlp,5451.0,6997.0,400.5,raw,none,none
+none,mlp,5489.0,6926.0,168.3,raw,none,none
+quantile,gbr_cpu,5589.0,7100.0,15.2,raw,none,none
+standard,mlp,5593.0,7083.0,387.2,raw,none,none
+standard,gbr_cpu,5595.0,7107.0,15.3,raw,none,none
+yeo_john,gbr_cpu,5595.0,7107.0,15.6,raw,none,none
+none,gbr_cpu,5597.0,7108.0,15.2,raw,none,none
+robust,gbr_cpu,5597.0,7108.0,15.3,raw,none,none
+yeo_john,lgbm_gpu,5929.0,7702.0,13.9,raw,none,none
+none,lgbm_gpu,5937.0,7712.0,13.7,raw,none,none
+quantile,lgbm_gpu,5942.0,7708.0,14.1,raw,none,none
+robust,lgbm_gpu,5944.0,7715.0,14.1,raw,none,none
+quantile,knn,5977.0,7613.0,1.1,raw,none,none
+standard,lgbm_gpu,5980.0,7762.0,14.3,raw,none,none
+yeo_john,cat_gpu,6000.0,7682.0,26.7,raw,none,none
+robust,cat_gpu,6000.0,7682.0,26.3,raw,none,none
+standard,cat_gpu,6000.0,7682.0,26.0,raw,none,none
+none,cat_gpu,6000.0,7682.0,28.2,raw,none,none
+quantile,cat_gpu,6002.0,7681.0,26.5,raw,none,none
+quantile,xgb_gpu,6032.0,7808.0,6.3,raw,none,none
+yeo_john,xgb_gpu,6100.0,7905.0,6.7,raw,none,none
+robust,xgb_gpu,6100.0,7905.0,6.3,raw,none,none
+none,xgb_gpu,6100.0,7905.0,6.0,raw,none,none
+standard,xgb_gpu,6100.0,7905.0,6.4,raw,none,none
+quantile,svr,6133.0,7840.0,115.7,raw,none,none
+quantile,rf_cpu,6146.0,7944.0,40.9,raw,none,none
+yeo_john,rf_cpu,6156.0,7954.0,40.6,raw,none,none
+robust,rf_cpu,6157.0,7955.0,39.7,raw,none,none
+none,rf_cpu,6157.0,7955.0,44.2,raw,none,none
+standard,rf_cpu,6157.0,7955.0,39.7,raw,none,none
+robust,svr,6177.0,7810.0,116.7,raw,none,none
+none,knn,6218.0,7884.0,0.3,raw,none,none
+standard,svr,6237.0,7875.0,115.0,raw,none,none
+yeo_john,knn,6239.0,7896.0,1.2,raw,none,none
+yeo_john,svr,6296.0,8016.0,117.8,raw,none,none
+robust,knn,6312.0,8036.0,0.5,raw,none,none
+standard,knn,6318.0,8030.0,0.9,raw,none,none
+none,svr,6849.0,8974.0,116.2,raw,none,none
+robust,elastic,5017.0,6291.0,3.4,raw,none,"{'alpha': 0.06425830257362923, 'l1_ratio': 0.1493692279963183}"
+yeo_john,elastic,5085.0,6316.0,52.7,raw,none,"{'alpha': 0.09933881881192982, 'l1_ratio': 0.13883744343256754}"
+standard,elastic,5150.0,6343.0,4.7,raw,none,"{'alpha': 0.09817475835573705, 'l1_ratio': 0.008840772702785712}"
+robust,cat_gpu,5205.0,6609.0,969.0,raw,none,"{'iterations': 602, 'learning_rate': 0.010205937988052288, 'depth': 5, 'l2_leaf_reg': 3.3643960802158333}"
+none,cat_gpu,5218.0,6679.0,1587.7,raw,none,"{'iterations': 601, 'learning_rate': 0.012905510590652265, 'depth': 5, 'l2_leaf_reg': 4.875402592692988}"
+yeo_john,ridge,5219.0,6434.0,17.6,raw,none,{'alpha': 99.3219265574683}
+quantile,elastic,5221.0,6458.0,11.2,raw,none,"{'alpha': 0.08671065008381297, 'l1_ratio': 0.024741266963737907}"
+yeo_john,lasso,5230.0,6444.0,3.3,raw,none,{}
+yeo_john,cat_gpu,5231.0,6637.0,1730.5,raw,none,"{'iterations': 878, 'learning_rate': 0.010038262687745256, 'depth': 4, 'l2_leaf_reg': 9.84781102610083}"
+standard,cat_gpu,5232.0,6614.0,2115.5,raw,none,"{'iterations': 730, 'learning_rate': 0.010576873252136795, 'depth': 4, 'l2_leaf_reg': 5.266344790338346}"
+quantile,cat_gpu,5235.0,6743.0,1771.9,raw,none,"{'iterations': 600, 'learning_rate': 0.010160487324290082, 'depth': 7, 'l2_leaf_reg': 1.0436127959565102}"
+robust,ridge,5285.0,6473.0,1.1,raw,none,{'alpha': 99.32772366421305}
+quantile,gbr_cpu,5286.0,6768.0,16.2,raw,none,{}
+yeo_john,gbr_cpu,5291.0,6777.0,15.8,raw,none,{}
+none,gbr_cpu,5292.0,6779.0,15.0,raw,none,{}
+standard,gbr_cpu,5292.0,6779.0,14.6,raw,none,{}
+robust,gbr_cpu,5292.0,6779.0,16.2,raw,none,{}
+quantile,ridge,5351.0,6590.0,6.5,raw,none,{'alpha': 96.77155335468194}
+standard,ridge,5352.0,6541.0,1.4,raw,none,{'alpha': 92.93007722166253}
+quantile,lasso,5361.0,6601.0,0.4,raw,none,{}
+robust,lasso,5366.0,6556.0,0.2,raw,none,{}
+standard,lasso,5366.0,6556.0,0.2,raw,none,{}
+none,lasso,5366.0,6556.0,0.2,raw,none,{}
+none,ridge,5366.0,6556.0,1.0,raw,none,{'alpha': 0.00104234479062145}
+none,elastic,5366.0,6556.0,4.5,raw,none,"{'alpha': 0.00030358975816144795, 'l1_ratio': 0.9997549350993234}"
+quantile,svr,5774.0,7500.0,196.8,raw,none,{}
+quantile,knn,5775.0,7393.0,2.4,raw,none,{}
+robust,svr,5786.0,7421.0,83.1,raw,none,{}
+yeo_john,rf_cpu,5787.0,7642.0,138.0,raw,none,{}
+robust,rf_cpu,5789.0,7643.0,24.4,raw,none,{}
+standard,rf_cpu,5789.0,7643.0,132.8,raw,none,{}
+none,rf_cpu,5789.0,7644.0,128.1,raw,none,{}
+quantile,rf_cpu,5796.0,7650.0,144.8,raw,none,{}
+yeo_john,svr,5841.0,7596.0,202.7,raw,none,{}
+standard,svr,5883.0,7526.0,202.3,raw,none,{}
+yeo_john,knn,5909.0,7527.0,2.1,raw,none,{}
+robust,lgbm_gpu,5949.0,7827.0,1488.3,raw,none,"{'n_estimators': 404, 'lr': 0.010349485597713643, 'leaves': 32, 'subsample': 0.9992557059608788, 'colsample': 0.7549247784683579}"
+standard,knn,5985.0,7644.0,1.9,raw,none,{}
+robust,knn,5991.0,7670.0,1.1,raw,none,{}
+yeo_john,lgbm_gpu,6026.0,7915.0,1585.4,raw,none,"{'n_estimators': 402, 'lr': 0.010233625419689928, 'leaves': 119, 'subsample': 0.8623132094276407, 'colsample': 0.6007705304986664}"
+quantile,lgbm_gpu,6059.0,7991.0,1807.1,raw,none,"{'n_estimators': 536, 'lr': 0.01035762804287973, 'leaves': 126, 'subsample': 0.8800799270542983, 'colsample': 0.6028773736021635}"
+none,knn,6072.0,7712.0,0.3,raw,none,{}
+standard,lgbm_gpu,6073.0,8036.0,1063.5,raw,none,"{'n_estimators': 489, 'lr': 0.01277726329740171, 'leaves': 31, 'subsample': 0.6629950497192743, 'colsample': 0.8834535853775006}"
+none,lgbm_gpu,6093.0,8063.0,1176.1,raw,none,"{'n_estimators': 526, 'lr': 0.01016444640731024, 'leaves': 33, 'subsample': 0.7983907399945382, 'colsample': 0.7092189044666827}"
+none,svr,6396.0,8651.0,192.1,raw,none,{}
+robust,xgb_gpu,6871.0,9037.0,159.7,raw,none,"{'n_estimators': 578, 'lr': 0.010068712878888313, 'max_depth': 6, 'subsample': 0.7329960922172256, 'colsample': 0.6086817383796614}"
+quantile,xgb_gpu,6889.0,9277.0,266.6,raw,none,"{'n_estimators': 400, 'lr': 0.010022424398832957, 'max_depth': 5, 'subsample': 0.9947580784253672, 'colsample': 0.6453340428026098}"
+none,xgb_gpu,6963.0,9365.0,225.9,raw,none,"{'n_estimators': 604, 'lr': 0.010130958338246945, 'max_depth': 4, 'subsample': 0.6737642604412676, 'colsample': 0.8752691838318287}"
+yeo_john,xgb_gpu,6965.0,9370.0,237.2,raw,none,"{'n_estimators': 474, 'lr': 0.01441987896921126, 'max_depth': 4, 'subsample': 0.8401300298451918, 'colsample': 0.6890285504516654}"
+standard,xgb_gpu,7079.0,9527.0,289.5,raw,none,"{'n_estimators': 406, 'lr': 0.011694952099591713, 'max_depth': 5, 'subsample': 0.9377265547983498, 'colsample': 0.6540553503719849}"
+none,ridge,318.19,518.37,0.0 s,basic,none,none
+none,lasso,318.19,518.37,8.4 s,basic,none,none
+none,elastic,318.19,518.37,8.4 s,basic,none,none
+none,knn,735.88,1024.59,0.8 s,basic,none,none
+none,svr,1898.67,2511.62,191.3 s,basic,none,none
+none,rf,363.25,541.65,127.9 s,basic,none,none
+none,gbr,361.79,551.78,66.7 s,basic,none,none
+none,xgb,435.73,665.06,6.8 s,basic,none,none
+none,lgbm,442.22,667.21,16.7 s,basic,none,none
+none,cat,401.23,618.15,26.7 s,basic,none,none
+standard,ridge,317.94,518.38,0.1 s,basic,none,none
+standard,lasso,318.19,518.37,4.7 s,basic,none,none
+standard,elastic,316.56,518.94,4.8 s,basic,none,none
+standard,knn,2079.64,2660.41,0.8 s,basic,none,none
+standard,svr,3448.06,4500.79,132.8 s,basic,none,none
+standard,rf,363.38,541.78,114.6 s,basic,none,none
+standard,gbr,361.72,551.4,66.8 s,basic,none,none
+standard,xgb,435.62,667.19,6.8 s,basic,none,none
+standard,lgbm,440.95,665.0,16.8 s,basic,none,none
+standard,cat,400.54,618.47,27.0 s,basic,none,none
+robust,ridge,316.99,518.95,0.1 s,basic,none,none
+robust,lasso,318.19,518.37,4.2 s,basic,none,none
+robust,elastic,325.58,539.3,3.9 s,basic,none,none
+robust,knn,2117.35,2705.36,0.8 s,basic,none,none
+robust,svr,3397.95,4405.86,138.8 s,basic,none,none
+robust,rf,363.25,541.7,109.8 s,basic,none,none
+robust,gbr,361.79,551.78,66.3 s,basic,none,none
+robust,xgb,435.94,666.1,7.2 s,basic,none,none
+robust,lgbm,433.75,656.27,17.2 s,basic,none,none
+robust,cat,400.54,618.47,26.3 s,basic,none,none
+yeo_john,ridge,661.7,913.28,0.9 s,basic,none,none
+yeo_john,lasso,661.7,912.93,6.3 s,basic,none,none
+yeo_john,elastic,661.32,915.21,5.9 s,basic,none,none
+yeo_john,knn,2075.84,2685.65,1.7 s,basic,none,none
+yeo_john,svr,3540.93,4676.89,138.0 s,basic,none,none
+yeo_john,rf,363.62,542.89,112.1 s,basic,none,none
+yeo_john,gbr,361.63,551.35,67.3 s,basic,none,none
+yeo_john,xgb,435.98,666.09,8.4 s,basic,none,none
+yeo_john,lgbm,440.82,665.02,15.5 s,basic,none,none
+yeo_john,cat,400.69,618.63,26.9 s,basic,none,none
+quantile,ridge,1240.31,2122.27,0.4 s,basic,none,none
+quantile,lasso,1240.18,2122.47,3.5 s,basic,none,none
+quantile,elastic,1241.36,2120.96,3.2 s,basic,none,none
+quantile,knn,2481.73,3354.23,1.1 s,basic,none,none
+quantile,svr,4464.97,5680.76,137.1 s,basic,none,none
+quantile,rf,363.51,543.62,111.0 s,basic,none,none
+quantile,gbr,363.01,551.05,66.8 s,basic,none,none
+quantile,xgb,428.79,657.42,7.6 s,basic,none,none
+quantile,lgbm,440.96,665.51,17.7 s,basic,none,none
+quantile,cat,400.45,618.46,27.2 s,basic,none,none
+none,ridge,318.19,518.37,0.1 s,basic,top20,none
+none,lasso,318.19,518.37,8.5 s,basic,top20,none
+none,elastic,318.19,518.37,8.4 s,basic,top20,none
+none,knn,735.88,1024.59,0.7 s,basic,top20,none
+none,svr,1898.67,2511.62,197.3 s,basic,top20,none
+none,rf,363.25,541.65,110.7 s,basic,top20,none
+none,gbr,361.79,551.78,66.5 s,basic,top20,none
+none,xgb,435.73,665.06,7.1 s,basic,top20,none
+none,lgbm,442.35,667.35,17.2 s,basic,top20,none
+none,cat,401.23,618.15,26.9 s,basic,top20,none
+standard,ridge,317.94,518.38,0.1 s,basic,top20,none
+standard,lasso,318.19,518.37,4.8 s,basic,top20,none
+standard,elastic,316.56,518.94,4.9 s,basic,top20,none
+standard,knn,2079.64,2660.41,0.8 s,basic,top20,none
+standard,svr,3448.06,4500.79,135.6 s,basic,top20,none
+standard,rf,363.38,541.78,109.7 s,basic,top20,none
+standard,gbr,361.72,551.4,66.2 s,basic,top20,none
+standard,xgb,435.62,667.19,7.3 s,basic,top20,none
+standard,lgbm,440.83,664.92,18.7 s,basic,top20,none
+standard,cat,400.54,618.47,26.8 s,basic,top20,none
+robust,ridge,316.99,518.95,0.1 s,basic,top20,none
+robust,lasso,318.19,518.37,4.3 s,basic,top20,none
+robust,elastic,325.58,539.3,4.0 s,basic,top20,none
+robust,knn,2117.35,2705.36,0.8 s,basic,top20,none
+robust,svr,3397.95,4405.86,135.8 s,basic,top20,none
+robust,rf,363.25,541.7,111.3 s,basic,top20,none
+robust,gbr,361.79,551.78,66.2 s,basic,top20,none
+robust,xgb,435.94,666.1,7.5 s,basic,top20,none
+robust,lgbm,433.75,656.24,16.9 s,basic,top20,none
+robust,cat,400.54,618.47,26.8 s,basic,top20,none
+yeo_john,ridge,661.7,913.28,1.0 s,basic,top20,none
+yeo_john,lasso,661.7,912.93,6.5 s,basic,top20,none
+yeo_john,elastic,661.32,915.21,6.3 s,basic,top20,none
+yeo_john,knn,2075.84,2685.65,1.7 s,basic,top20,none
+yeo_john,svr,3540.93,4676.89,136.4 s,basic,top20,none
+yeo_john,rf,363.62,542.89,112.7 s,basic,top20,none
+yeo_john,gbr,361.63,551.35,67.1 s,basic,top20,none
+yeo_john,xgb,435.98,666.09,8.1 s,basic,top20,none
+yeo_john,lgbm,440.79,664.99,18.5 s,basic,top20,none
+yeo_john,cat,400.69,618.63,27.7 s,basic,top20,none
+quantile,ridge,1240.31,2122.27,0.4 s,basic,top20,none
+quantile,lasso,1240.18,2122.47,3.5 s,basic,top20,none
+quantile,elastic,1241.36,2120.96,3.4 s,basic,top20,none
+quantile,knn,2481.73,3354.23,1.1 s,basic,top20,none
+quantile,svr,4464.97,5680.76,136.2 s,basic,top20,none
+quantile,rf,363.51,543.62,111.6 s,basic,top20,none
+quantile,gbr,363.01,551.05,67.1 s,basic,top20,none
+quantile,xgb,428.79,657.42,7.8 s,basic,top20,none
+quantile,lgbm,440.19,664.54,18.0 s,basic,top20,none
+quantile,cat,400.45,618.46,27.5 s,basic,top20,none
+none,ridge,316.4,518.59,1377.2 s,basic,rf_sfm,none
+none,lasso,316.4,518.59,1787.8 s,basic,rf_sfm,none
+none,elastic,316.4,518.59,2290.1 s,basic,rf_sfm,none
+none,knn,735.88,1024.6,2276.2 s,basic,rf_sfm,none
+none,svr,1595.24,2230.86,2651.8 s,basic,rf_sfm,none
+none,rf,356.99,534.55,2698.7 s,basic,rf_sfm,none
+none,gbr,359.68,548.57,2402.0 s,basic,rf_sfm,none
+none,xgb,453.37,693.52,2297.0 s,basic,rf_sfm,none
+none,lgbm,434.1,651.61,2308.3 s,basic,rf_sfm,none
+none,cat,409.18,630.54,2355.3 s,basic,rf_sfm,none
+standard,ridge,316.07,518.57,2288.4 s,basic,rf_sfm,none
+standard,lasso,316.4,518.59,2286.6 s,basic,rf_sfm,none
+standard,elastic,314.04,518.96,2255.7 s,basic,rf_sfm,none
+standard,knn,1230.59,1601.97,2271.0 s,basic,rf_sfm,none
+standard,svr,2222.92,3133.4,2551.9 s,basic,rf_sfm,none
+standard,rf,357.01,534.59,2693.3 s,basic,rf_sfm,none
+standard,gbr,359.68,548.58,2375.4 s,basic,rf_sfm,none
+standard,xgb,453.98,693.98,2282.1 s,basic,rf_sfm,none
+standard,lgbm,424.43,640.15,2297.3 s,basic,rf_sfm,none
+standard,cat,409.0,630.42,2326.6 s,basic,rf_sfm,none
+robust,ridge,314.67,519.02,2272.5 s,basic,rf_sfm,none
+robust,lasso,316.39,518.59,2266.0 s,basic,rf_sfm,none
+robust,elastic,318.22,537.7,2271.5 s,basic,rf_sfm,none
+robust,knn,1254.31,1634.07,2304.0 s,basic,rf_sfm,none
+robust,svr,2225.85,3077.9,2594.2 s,basic,rf_sfm,none
+robust,rf,356.96,534.51,2754.5 s,basic,rf_sfm,none
+robust,gbr,359.68,548.58,2444.3 s,basic,rf_sfm,none
+robust,xgb,454.12,694.28,2393.4 s,basic,rf_sfm,none
+robust,lgbm,422.78,639.86,2414.9 s,basic,rf_sfm,none
+robust,cat,409.0,630.42,2456.2 s,basic,rf_sfm,none
+yeo_john,ridge,664.72,908.04,2399.0 s,basic,rf_sfm,none
+yeo_john,lasso,664.74,907.74,2390.5 s,basic,rf_sfm,none
+yeo_john,elastic,664.11,909.79,2289.3 s,basic,rf_sfm,none
+yeo_john,knn,1208.0,1606.51,2280.9 s,basic,rf_sfm,none
+yeo_john,svr,2367.85,3430.13,2562.4 s,basic,rf_sfm,none
+yeo_john,rf,357.47,535.91,2696.5 s,basic,rf_sfm,none
+yeo_john,gbr,359.97,549.02,2378.6 s,basic,rf_sfm,none
+yeo_john,xgb,454.17,694.43,2310.6 s,basic,rf_sfm,none
+yeo_john,lgbm,425.97,643.38,2394.2 s,basic,rf_sfm,none
+yeo_john,cat,409.05,630.52,2424.4 s,basic,rf_sfm,none
+quantile,ridge,1226.93,2113.45,2316.4 s,basic,rf_sfm,none
+quantile,lasso,1226.86,2113.71,2271.0 s,basic,rf_sfm,none
+quantile,elastic,1227.7,2111.86,2363.6 s,basic,rf_sfm,none
+quantile,knn,1445.03,1953.36,2411.0 s,basic,rf_sfm,none
+quantile,svr,3286.64,4807.52,2694.5 s,basic,rf_sfm,none
+quantile,rf,357.64,536.86,2832.5 s,basic,rf_sfm,none
+quantile,gbr,360.17,548.92,2472.4 s,basic,rf_sfm,none
+quantile,xgb,450.96,685.86,2391.5 s,basic,rf_sfm,none
+quantile,lgbm,428.19,646.24,2378.5 s,basic,rf_sfm,none
+quantile,cat,409.0,630.42,2408.0 s,basic,rf_sfm,none
+none,ridge,781.05,1101.52,0.2 s,basic,pca95,none
+none,lasso,781.05,1101.52,0.2 s,basic,pca95,none
+none,elastic,781.05,1101.52,0.2 s,basic,pca95,none
+none,knn,1017.48,1386.35,0.5 s,basic,pca95,none
+none,svr,1552.15,2421.98,283.2 s,basic,pca95,none
+none,rf,982.32,1344.62,174.8 s,basic,pca95,none
+none,gbr,988.17,1357.17,48.5 s,basic,pca95,none
+none,xgb,1083.77,1496.15,9.9 s,basic,pca95,none
+none,lgbm,1223.8,1670.32,25.3 s,basic,pca95,none
+none,cat,898.8,1232.66,56.5 s,basic,pca95,none
+standard,ridge,915.27,1241.05,0.2 s,basic,pca95,none
+standard,lasso,915.33,1241.07,0.2 s,basic,pca95,none
+standard,elastic,914.91,1241.04,0.3 s,basic,pca95,none
+standard,knn,2052.95,2628.74,7.7 s,basic,pca95,none
+standard,svr,3408.64,4449.39,297.4 s,basic,pca95,none
+standard,rf,1759.99,2298.72,673.9 s,basic,pca95,none
+standard,gbr,1614.0,2069.85,193.7 s,basic,pca95,none
+standard,xgb,1430.72,1889.89,10.3 s,basic,pca95,none
+standard,lgbm,1383.95,1819.81,26.6 s,basic,pca95,none
+standard,cat,1261.36,1668.47,58.9 s,basic,pca95,none
+robust,ridge,1006.24,1357.45,0.2 s,basic,pca95,none
+robust,lasso,1006.48,1357.56,0.3 s,basic,pca95,none
+robust,elastic,1004.8,1358.27,0.3 s,basic,pca95,none
+robust,knn,2067.62,2654.87,6.1 s,basic,pca95,none
+robust,svr,3472.53,4492.02,291.1 s,basic,pca95,none
+robust,rf,1794.3,2348.96,621.4 s,basic,pca95,none
+robust,gbr,1660.3,2151.44,180.5 s,basic,pca95,none
+robust,xgb,1380.03,1815.16,10.4 s,basic,pca95,none
+robust,lgbm,1378.19,1800.95,26.9 s,basic,pca95,none
+robust,cat,1280.93,1687.65,57.8 s,basic,pca95,none
+yeo_john,ridge,1661.91,2167.78,2.1 s,basic,pca95,none
+yeo_john,lasso,1661.88,2167.73,2.2 s,basic,pca95,none
+yeo_john,elastic,1662.11,2168.14,2.2 s,basic,pca95,none
+yeo_john,knn,2241.07,2998.88,8.5 s,basic,pca95,none
+yeo_john,svr,3582.23,4702.35,294.9 s,basic,pca95,none
+yeo_john,rf,1863.22,2565.0,628.0 s,basic,pca95,none
+yeo_john,gbr,1751.27,2349.96,182.1 s,basic,pca95,none
+yeo_john,xgb,1487.62,1987.59,12.3 s,basic,pca95,none
+yeo_john,lgbm,1477.86,1985.25,28.2 s,basic,pca95,none
+yeo_john,cat,1415.13,1943.19,59.1 s,basic,pca95,none
+quantile,ridge,4122.26,5130.68,0.8 s,basic,pca95,none
+quantile,lasso,4122.3,5130.71,0.9 s,basic,pca95,none
+quantile,elastic,4121.85,5130.31,0.9 s,basic,pca95,none
+quantile,knn,3744.02,5173.98,5.7 s,basic,pca95,none
+quantile,svr,4942.04,6268.96,294.4 s,basic,pca95,none
+quantile,rf,3467.72,4801.64,561.6 s,basic,pca95,none
+quantile,gbr,3495.6,4612.18,155.6 s,basic,pca95,none
+quantile,xgb,3308.77,4585.89,11.1 s,basic,pca95,none
+quantile,lgbm,3317.62,4579.31,26.4 s,basic,pca95,none
+quantile,cat,3333.71,4546.51,60.5 s,basic,pca95,none
+none,ridge,5560.64,6788.99,0.1 s,lagTemp,none,none
+none,lasso,5560.61,6788.94,9.7 s,lagTemp,none,none
+none,elastic,5560.76,6789.38,9.3 s,lagTemp,none,none
+none,knn,5591.3,6891.4,0.5 s,lagTemp,none,none
+none,svr,5618.13,6843.17,365.2 s,lagTemp,none,none
+none,rf,4768.83,6287.68,333.4 s,lagTemp,none,none
+none,gbr,4944.86,6184.21,60.3 s,lagTemp,none,none
+none,xgb,4810.91,6325.32,10.3 s,lagTemp,none,none
+none,lgbm,4847.51,6308.49,26.4 s,lagTemp,none,none
+none,cat,4817.52,6233.88,66.9 s,lagTemp,none,none
+standard,ridge,5560.45,6788.72,0.1 s,lagTemp,none,none
+standard,lasso,5560.61,6788.94,5.5 s,lagTemp,none,none
+standard,elastic,5559.44,6787.35,5.0 s,lagTemp,none,none
+standard,knn,5380.13,7025.77,3.0 s,lagTemp,none,none
+standard,svr,5943.09,7444.61,290.9 s,lagTemp,none,none
+standard,rf,4768.87,6287.44,334.3 s,lagTemp,none,none
+standard,gbr,4944.69,6184.05,58.7 s,lagTemp,none,none
+standard,xgb,4799.43,6308.54,10.5 s,lagTemp,none,none
+standard,lgbm,4794.17,6263.64,26.2 s,lagTemp,none,none
+standard,cat,4809.11,6232.71,67.8 s,lagTemp,none,none
+robust,ridge,5559.59,6787.5,0.1 s,lagTemp,none,none
+robust,lasso,5560.61,6788.94,5.2 s,lagTemp,none,none
+robust,elastic,5553.95,6780.0,3.7 s,lagTemp,none,none
+robust,knn,5350.93,7001.61,1.9 s,lagTemp,none,none
+robust,svr,5882.48,7380.65,293.8 s,lagTemp,none,none
+robust,rf,4768.68,6287.1,335.3 s,lagTemp,none,none
+robust,gbr,4944.67,6183.95,58.4 s,lagTemp,none,none
+robust,xgb,4799.43,6308.54,11.0 s,lagTemp,none,none
+robust,lgbm,4820.65,6306.93,26.2 s,lagTemp,none,none
+robust,cat,4808.88,6230.94,66.6 s,lagTemp,none,none
+yeo_john,ridge,5125.01,6333.41,1.1 s,lagTemp,none,none
+yeo_john,lasso,5125.07,6333.53,8.5 s,lagTemp,none,none
+yeo_john,elastic,5124.38,6332.55,6.6 s,lagTemp,none,none
+yeo_john,knn,5363.99,7001.84,3.7 s,lagTemp,none,none
+yeo_john,svr,5865.24,7498.61,294.3 s,lagTemp,none,none
+yeo_john,rf,4764.11,6283.64,336.0 s,lagTemp,none,none
+yeo_john,gbr,4944.85,6184.28,59.2 s,lagTemp,none,none
+yeo_john,xgb,4798.57,6307.47,11.4 s,lagTemp,none,none
+yeo_john,lgbm,4788.38,6251.47,27.3 s,lagTemp,none,none
+yeo_john,cat,4809.08,6232.66,67.3 s,lagTemp,none,none
+quantile,ridge,5657.42,7060.93,0.5 s,lagTemp,none,none
+quantile,lasso,5657.53,7061.21,5.2 s,lagTemp,none,none
+quantile,elastic,5656.54,7058.69,5.0 s,lagTemp,none,none
+quantile,knn,5288.28,6856.51,3.6 s,lagTemp,none,none
+quantile,svr,5655.11,7188.47,291.8 s,lagTemp,none,none
+quantile,rf,4763.11,6284.62,335.5 s,lagTemp,none,none
+quantile,gbr,4944.9,6184.75,58.8 s,lagTemp,none,none
+quantile,xgb,4811.26,6317.53,11.4 s,lagTemp,none,none
+quantile,lgbm,4769.79,6239.36,26.5 s,lagTemp,none,none
+quantile,cat,4806.8,6228.7,67.8 s,lagTemp,none,none
+none,ridge,5560.64,6788.99,0.1 s,lagTemp,top20,none
+none,lasso,5560.61,6788.94,11.0 s,lagTemp,top20,none
+none,elastic,5560.76,6789.38,9.3 s,lagTemp,top20,none
+none,knn,5591.3,6891.4,0.4 s,lagTemp,top20,none
+none,svr,5618.13,6843.17,365.4 s,lagTemp,top20,none
+none,rf,4768.83,6287.68,334.1 s,lagTemp,top20,none
+none,gbr,4944.86,6184.21,58.3 s,lagTemp,top20,none
+none,xgb,4810.91,6325.32,10.4 s,lagTemp,top20,none
+none,lgbm,4829.02,6288.84,26.1 s,lagTemp,top20,none
+none,cat,4817.52,6233.88,67.4 s,lagTemp,top20,none
+standard,ridge,5560.45,6788.72,0.1 s,lagTemp,top20,none
+standard,lasso,5560.61,6788.94,5.4 s,lagTemp,top20,none
+standard,elastic,5559.44,6787.35,5.0 s,lagTemp,top20,none
+standard,knn,5380.13,7025.77,3.2 s,lagTemp,top20,none
+standard,svr,5943.09,7444.61,292.3 s,lagTemp,top20,none
+standard,rf,4768.87,6287.44,334.3 s,lagTemp,top20,none
+standard,gbr,4944.69,6184.05,58.7 s,lagTemp,top20,none
+standard,xgb,4799.43,6308.54,11.0 s,lagTemp,top20,none
+standard,lgbm,4795.65,6265.29,26.2 s,lagTemp,top20,none
+standard,cat,4809.11,6232.71,67.6 s,lagTemp,top20,none
+robust,ridge,5559.59,6787.5,0.1 s,lagTemp,top20,none
+robust,lasso,5560.61,6788.94,5.2 s,lagTemp,top20,none
+robust,elastic,5553.95,6780.0,3.5 s,lagTemp,top20,none
+robust,knn,5350.93,7001.61,1.8 s,lagTemp,top20,none
+robust,svr,5882.48,7380.65,292.4 s,lagTemp,top20,none
+robust,rf,4768.68,6287.1,333.4 s,lagTemp,top20,none
+robust,gbr,4944.67,6183.95,57.9 s,lagTemp,top20,none
+robust,xgb,4799.43,6308.54,10.4 s,lagTemp,top20,none
+robust,lgbm,4820.07,6305.68,26.2 s,lagTemp,top20,none
+robust,cat,4808.88,6230.94,65.0 s,lagTemp,top20,none
+yeo_john,ridge,5125.01,6333.41,1.1 s,lagTemp,top20,none
+yeo_john,lasso,5125.07,6333.53,7.3 s,lagTemp,top20,none
+yeo_john,elastic,5124.38,6332.55,6.8 s,lagTemp,top20,none
+yeo_john,knn,5363.99,7001.84,3.8 s,lagTemp,top20,none
+yeo_john,svr,5865.24,7498.61,295.0 s,lagTemp,top20,none
+yeo_john,rf,4764.11,6283.64,336.2 s,lagTemp,top20,none
+yeo_john,gbr,4944.85,6184.28,59.4 s,lagTemp,top20,none
+yeo_john,xgb,4798.57,6307.47,11.4 s,lagTemp,top20,none
+yeo_john,lgbm,4787.8,6250.68,27.2 s,lagTemp,top20,none
+yeo_john,cat,4809.08,6232.66,68.7 s,lagTemp,top20,none
+quantile,ridge,5657.42,7060.93,0.4 s,lagTemp,top20,none
+quantile,lasso,5657.53,7061.21,6.2 s,lagTemp,top20,none
+quantile,elastic,5656.54,7058.69,5.1 s,lagTemp,top20,none
+quantile,knn,5288.28,6856.51,3.8 s,lagTemp,top20,none
+quantile,svr,5655.11,7188.47,291.7 s,lagTemp,top20,none
+quantile,rf,4763.11,6284.62,334.6 s,lagTemp,top20,none
+quantile,gbr,4944.9,6184.75,58.6 s,lagTemp,top20,none
+quantile,xgb,4811.26,6317.53,10.6 s,lagTemp,top20,none
+quantile,lgbm,4769.75,6239.08,26.5 s,lagTemp,top20,none
+quantile,cat,4806.8,6228.7,68.6 s,lagTemp,top20,none
+none,ridge,5643.56,6890.57,327.8 s,lagTemp,rf_sfm,none
+none,lasso,5643.57,6890.57,330.0 s,lagTemp,rf_sfm,none
+none,elastic,5643.56,6890.57,328.7 s,lagTemp,rf_sfm,none
+none,knn,5592.55,6891.48,329.3 s,lagTemp,rf_sfm,none
+none,svr,5650.64,6873.91,541.4 s,lagTemp,rf_sfm,none
+none,rf,4893.44,6499.8,419.5 s,lagTemp,rf_sfm,none
+none,gbr,4967.53,6235.71,346.3 s,lagTemp,rf_sfm,none
+none,xgb,4918.33,6451.1,333.6 s,lagTemp,rf_sfm,none
+none,lgbm,4927.94,6453.92,336.1 s,lagTemp,rf_sfm,none
+none,cat,4912.44,6390.6,358.9 s,lagTemp,rf_sfm,none
+standard,ridge,5643.42,6890.36,327.1 s,lagTemp,rf_sfm,none
+standard,lasso,5643.57,6890.57,328.7 s,lagTemp,rf_sfm,none
+standard,elastic,5642.58,6889.08,327.9 s,lagTemp,rf_sfm,none
+standard,knn,5364.19,7135.17,328.2 s,lagTemp,rf_sfm,none
+standard,svr,5891.75,7316.79,494.4 s,lagTemp,rf_sfm,none
+standard,rf,4893.5,6499.8,419.8 s,lagTemp,rf_sfm,none
+standard,gbr,4967.49,6235.68,345.9 s,lagTemp,rf_sfm,none
+standard,xgb,4914.87,6445.97,332.9 s,lagTemp,rf_sfm,none
+standard,lgbm,4914.76,6440.08,337.9 s,lagTemp,rf_sfm,none
+standard,cat,4906.91,6378.53,357.5 s,lagTemp,rf_sfm,none
+robust,ridge,5642.58,6889.1,326.3 s,lagTemp,rf_sfm,none
+robust,lasso,5643.57,6890.57,327.9 s,lagTemp,rf_sfm,none
+robust,elastic,5637.57,6881.59,327.9 s,lagTemp,rf_sfm,none
+robust,knn,5348.79,7120.26,329.6 s,lagTemp,rf_sfm,none
+robust,svr,5871.26,7293.03,495.9 s,lagTemp,rf_sfm,none
+robust,rf,4893.17,6499.33,421.2 s,lagTemp,rf_sfm,none
+robust,gbr,4966.99,6234.97,347.0 s,lagTemp,rf_sfm,none
+robust,xgb,4914.87,6445.97,334.2 s,lagTemp,rf_sfm,none
+robust,lgbm,4916.63,6446.16,340.9 s,lagTemp,rf_sfm,none
+robust,cat,4907.88,6378.71,359.9 s,lagTemp,rf_sfm,none
+yeo_john,ridge,5169.88,6383.07,330.4 s,lagTemp,rf_sfm,none
+yeo_john,lasso,5169.99,6383.21,328.9 s,lagTemp,rf_sfm,none
+yeo_john,elastic,5169.26,6382.28,329.2 s,lagTemp,rf_sfm,none
+yeo_john,knn,5311.02,7084.91,331.0 s,lagTemp,rf_sfm,none
+yeo_john,svr,5810.98,7387.96,497.3 s,lagTemp,rf_sfm,none
+yeo_john,rf,4890.23,6496.85,419.9 s,lagTemp,rf_sfm,none
+yeo_john,gbr,4967.57,6235.95,347.2 s,lagTemp,rf_sfm,none
+yeo_john,xgb,4916.76,6447.45,335.5 s,lagTemp,rf_sfm,none
+yeo_john,lgbm,4902.37,6438.62,337.6 s,lagTemp,rf_sfm,none
+yeo_john,cat,4906.9,6378.49,360.6 s,lagTemp,rf_sfm,none
+quantile,ridge,5728.12,7150.71,327.6 s,lagTemp,rf_sfm,none
+quantile,lasso,5728.2,7150.95,328.0 s,lagTemp,rf_sfm,none
+quantile,elastic,5727.46,7148.74,327.2 s,lagTemp,rf_sfm,none
+quantile,knn,5329.34,7077.27,327.0 s,lagTemp,rf_sfm,none
+quantile,svr,5966.16,7483.12,492.8 s,lagTemp,rf_sfm,none
+quantile,rf,4891.74,6500.04,418.1 s,lagTemp,rf_sfm,none
+quantile,gbr,4967.27,6235.93,344.7 s,lagTemp,rf_sfm,none
+quantile,xgb,4950.54,6478.77,332.4 s,lagTemp,rf_sfm,none
+quantile,lgbm,4934.5,6478.4,335.8 s,lagTemp,rf_sfm,none
+quantile,cat,4906.98,6378.58,358.6 s,lagTemp,rf_sfm,none
+none,ridge,5658.92,6884.72,0.1 s,lagTemp,pca95,none
+none,lasso,5658.92,6884.72,0.1 s,lagTemp,pca95,none
+none,elastic,5658.92,6884.72,0.1 s,lagTemp,pca95,none
+none,knn,5957.39,7315.96,0.2 s,lagTemp,pca95,none
+none,svr,5800.03,7027.56,160.1 s,lagTemp,pca95,none
+none,rf,6274.02,7732.17,42.7 s,lagTemp,pca95,none
+none,gbr,5417.71,6597.35,6.2 s,lagTemp,pca95,none
+none,xgb,5387.54,6568.32,5.2 s,lagTemp,pca95,none
+none,lgbm,5393.9,6577.42,9.0 s,lagTemp,pca95,none
+none,cat,5303.09,6482.8,26.3 s,lagTemp,pca95,none
+standard,ridge,5577.17,6808.93,0.2 s,lagTemp,pca95,none
+standard,lasso,5577.27,6809.04,0.4 s,lagTemp,pca95,none
+standard,elastic,5576.52,6808.16,0.1 s,lagTemp,pca95,none
+standard,knn,5486.2,7061.91,1.2 s,lagTemp,pca95,none
+standard,svr,5948.13,7438.33,175.3 s,lagTemp,pca95,none
+standard,rf,5397.74,7115.3,139.1 s,lagTemp,pca95,none
+standard,gbr,5176.46,6512.29,34.2 s,lagTemp,pca95,none
+standard,xgb,5340.6,6918.77,6.6 s,lagTemp,pca95,none
+standard,lgbm,5345.71,6954.08,9.1 s,lagTemp,pca95,none
+standard,cat,5168.89,6598.29,33.7 s,lagTemp,pca95,none
+robust,ridge,5565.99,6797.69,0.3 s,lagTemp,pca95,none
+robust,lasso,5566.58,6798.37,0.3 s,lagTemp,pca95,none
+robust,elastic,5561.83,6792.79,0.2 s,lagTemp,pca95,none
+robust,knn,5493.15,7074.38,1.0 s,lagTemp,pca95,none
+robust,svr,5896.89,7375.75,170.4 s,lagTemp,pca95,none
+robust,rf,5268.38,6874.7,122.4 s,lagTemp,pca95,none
+robust,gbr,5233.56,6540.48,29.6 s,lagTemp,pca95,none
+robust,xgb,5370.75,6891.99,6.5 s,lagTemp,pca95,none
+robust,lgbm,5325.15,6864.84,9.1 s,lagTemp,pca95,none
+robust,cat,5208.03,6649.06,33.1 s,lagTemp,pca95,none
+yeo_john,ridge,5201.48,6392.15,0.8 s,lagTemp,pca95,none
+yeo_john,lasso,5201.54,6392.2,0.8 s,lagTemp,pca95,none
+yeo_john,elastic,5201.03,6391.69,0.8 s,lagTemp,pca95,none
+yeo_john,knn,5609.12,7212.57,1.6 s,lagTemp,pca95,none
+yeo_john,svr,5877.46,7478.23,173.3 s,lagTemp,pca95,none
+yeo_john,rf,5561.33,7210.21,123.7 s,lagTemp,pca95,none
+yeo_john,gbr,5239.49,6577.23,30.2 s,lagTemp,pca95,none
+yeo_john,xgb,5468.08,7021.63,7.1 s,lagTemp,pca95,none
+yeo_john,lgbm,5509.24,7070.43,9.6 s,lagTemp,pca95,none
+yeo_john,cat,5327.87,6862.12,33.1 s,lagTemp,pca95,none
+quantile,ridge,5594.27,6903.26,0.6 s,lagTemp,pca95,none
+quantile,lasso,5594.34,6903.33,0.5 s,lagTemp,pca95,none
+quantile,elastic,5593.75,6902.63,0.6 s,lagTemp,pca95,none
+quantile,knn,5528.74,7059.86,1.7 s,lagTemp,pca95,none
+quantile,svr,6019.5,7557.44,170.5 s,lagTemp,pca95,none
+quantile,rf,5439.73,6952.25,122.2 s,lagTemp,pca95,none
+quantile,gbr,5407.47,6693.05,29.6 s,lagTemp,pca95,none
+quantile,xgb,5648.5,7135.57,6.4 s,lagTemp,pca95,none
+quantile,lgbm,5620.82,7116.4,10.7 s,lagTemp,pca95,none
+quantile,cat,5486.77,6914.7,32.8 s,lagTemp,pca95,none
+none,ridge,320.44,517.73,0.2 s,feat50,none,none
+none,lasso,320.44,517.73,65.9 s,feat50,none,none
+none,elastic,319.95,517.6,2.7 s,feat50,none,none
+none,knn,947.8,1299.82,3.1 s,feat50,none,none
+none,svr,1960.26,2710.2,367.8 s,feat50,none,none
+none,rf,366.58,544.28,406.7 s,feat50,none,none
+none,gbr,365.03,551.91,97.9 s,feat50,none,none
+none,xgb,386.0,582.17,7.6 s,feat50,none,none
+none,lgbm,390.01,574.76,17.4 s,feat50,none,none
+none,cat,405.18,612.64,55.6 s,feat50,none,none
+standard,ridge,320.62,518.12,0.2 s,feat50,none,none
+standard,lasso,320.43,517.73,67.2 s,feat50,none,none
+standard,elastic,320.52,519.4,2.9 s,feat50,none,none
+standard,knn,1795.21,2315.97,3.1 s,feat50,none,none
+standard,svr,3050.4,4062.26,298.6 s,feat50,none,none
+standard,rf,366.68,544.4,403.1 s,feat50,none,none
+standard,gbr,364.98,551.84,96.9 s,feat50,none,none
+standard,xgb,389.55,586.73,7.3 s,feat50,none,none
+standard,lgbm,394.65,579.44,12.3 s,feat50,none,none
+standard,cat,404.49,612.57,37.4 s,feat50,none,none
+robust,ridge,320.58,519.27,0.3 s,feat50,none,none
+robust,lasso,320.42,517.73,66.8 s,feat50,none,none
+robust,elastic,336.33,540.0,3.0 s,feat50,none,none
+robust,knn,1833.83,2355.68,3.1 s,feat50,none,none
+robust,svr,3021.36,3987.49,295.5 s,feat50,none,none
+robust,rf,366.7,544.45,404.7 s,feat50,none,none
+robust,gbr,365.03,551.92,98.6 s,feat50,none,none
+robust,xgb,391.13,587.13,7.4 s,feat50,none,none
+robust,lgbm,394.88,581.5,12.8 s,feat50,none,none
+robust,cat,404.49,612.57,37.6 s,feat50,none,none
+yeo_john,ridge,478.23,704.8,2.2 s,feat50,none,none
+yeo_john,lasso,412.97,625.52,67.3 s,feat50,none,none
+yeo_john,elastic,536.51,776.69,4.8 s,feat50,none,none
+yeo_john,knn,1812.53,2360.19,5.2 s,feat50,none,none
+yeo_john,svr,3161.6,4244.89,297.1 s,feat50,none,none
+yeo_john,rf,366.19,544.9,384.4 s,feat50,none,none
+yeo_john,gbr,369.42,557.86,94.4 s,feat50,none,none
+yeo_john,xgb,383.12,572.27,9.6 s,feat50,none,none
+yeo_john,lgbm,388.73,574.57,14.2 s,feat50,none,none
+yeo_john,cat,401.18,607.53,38.0 s,feat50,none,none
+quantile,ridge,1237.58,2164.75,1.3 s,feat50,none,none
+quantile,lasso,1238.27,2166.33,29.7 s,feat50,none,none
+quantile,elastic,1236.95,2160.59,3.8 s,feat50,none,none
+quantile,knn,2112.15,2813.88,4.1 s,feat50,none,none
+quantile,svr,4024.64,5162.74,296.6 s,feat50,none,none
+quantile,rf,366.75,546.2,400.9 s,feat50,none,none
+quantile,gbr,365.31,552.46,98.9 s,feat50,none,none
+quantile,xgb,384.15,581.58,8.4 s,feat50,none,none
+quantile,lgbm,391.96,577.69,13.6 s,feat50,none,none
+quantile,cat,404.97,612.63,37.2 s,feat50,none,none
+none,ridge,319.79,516.36,0.1 s,feat50,top20,none
+none,lasso,319.79,516.36,50.5 s,feat50,top20,none
+none,elastic,318.89,515.94,2.1 s,feat50,top20,none
+none,knn,947.8,1299.82,2.8 s,feat50,top20,none
+none,svr,1913.86,2678.62,360.3 s,feat50,top20,none
+none,rf,371.29,550.05,355.6 s,feat50,top20,none
+none,gbr,370.79,555.41,89.3 s,feat50,top20,none
+none,xgb,397.59,589.77,7.1 s,feat50,top20,none
+none,lgbm,406.13,587.61,12.8 s,feat50,top20,none
+none,cat,404.02,608.76,36.0 s,feat50,top20,none
+standard,ridge,319.83,516.68,0.2 s,feat50,top20,none
+standard,lasso,319.78,516.36,47.0 s,feat50,top20,none
+standard,elastic,319.45,517.78,2.1 s,feat50,top20,none
+standard,knn,1487.61,1937.97,2.9 s,feat50,top20,none
+standard,svr,2558.18,3513.56,256.9 s,feat50,top20,none
+standard,rf,371.37,550.19,354.1 s,feat50,top20,none
+standard,gbr,370.79,555.43,89.5 s,feat50,top20,none
+standard,xgb,398.78,591.04,7.2 s,feat50,top20,none
+standard,lgbm,414.46,598.52,13.5 s,feat50,top20,none
+standard,cat,407.46,611.61,36.4 s,feat50,top20,none
+robust,ridge,319.69,517.85,0.3 s,feat50,top20,none
+robust,lasso,319.77,516.35,48.1 s,feat50,top20,none
+robust,elastic,336.14,538.99,5.0 s,feat50,top20,none
+robust,knn,1520.83,1980.82,3.0 s,feat50,top20,none
+robust,svr,2581.57,3508.36,257.8 s,feat50,top20,none
+robust,rf,371.32,550.15,360.2 s,feat50,top20,none
+robust,gbr,370.79,555.42,90.8 s,feat50,top20,none
+robust,xgb,398.3,590.98,7.2 s,feat50,top20,none
+robust,lgbm,412.34,597.58,12.0 s,feat50,top20,none
+robust,cat,407.46,611.61,36.7 s,feat50,top20,none
+yeo_john,ridge,475.77,702.74,2.5 s,feat50,top20,none
+yeo_john,lasso,410.36,622.71,50.2 s,feat50,top20,none
+yeo_john,elastic,534.14,774.91,4.3 s,feat50,top20,none
+yeo_john,knn,1562.0,2031.09,5.1 s,feat50,top20,none
+yeo_john,svr,2819.86,3841.28,274.0 s,feat50,top20,none
+yeo_john,rf,372.07,552.01,374.8 s,feat50,top20,none
+yeo_john,gbr,373.58,560.48,92.0 s,feat50,top20,none
+yeo_john,xgb,397.56,589.21,9.2 s,feat50,top20,none
+yeo_john,lgbm,389.31,563.49,13.9 s,feat50,top20,none
+yeo_john,cat,406.84,605.43,37.2 s,feat50,top20,none
+quantile,ridge,1237.06,2182.53,1.3 s,feat50,top20,none
+quantile,lasso,1237.7,2184.12,23.6 s,feat50,top20,none
+quantile,elastic,1236.57,2178.11,3.3 s,feat50,top20,none
+quantile,knn,1676.67,2243.07,4.1 s,feat50,top20,none
+quantile,svr,3324.87,4471.17,259.2 s,feat50,top20,none
+quantile,rf,372.99,553.74,358.9 s,feat50,top20,none
+quantile,gbr,370.41,553.91,91.4 s,feat50,top20,none
+quantile,xgb,401.41,592.45,8.3 s,feat50,top20,none
+quantile,lgbm,412.31,593.64,13.2 s,feat50,top20,none
+quantile,cat,398.93,596.36,37.1 s,feat50,top20,none
+none,ridge,314.22,515.87,1085.7 s,feat50,rf_sfm,none
+none,lasso,314.22,515.87,1118.0 s,feat50,rf_sfm,none
+none,elastic,313.92,515.72,1083.0 s,feat50,rf_sfm,none
+none,knn,1196.26,1615.8,1082.7 s,feat50,rf_sfm,none
+none,svr,2130.11,2906.41,1392.4 s,feat50,rf_sfm,none
+none,rf,356.71,536.6,1340.2 s,feat50,rf_sfm,none
+none,gbr,368.31,559.49,1130.5 s,feat50,rf_sfm,none
+none,xgb,404.58,607.1,1092.9 s,feat50,rf_sfm,none
+none,lgbm,411.34,602.08,1099.9 s,feat50,rf_sfm,none
+none,cat,398.11,608.91,1127.6 s,feat50,rf_sfm,none
+standard,ridge,314.02,515.81,1095.4 s,feat50,rf_sfm,none
+standard,lasso,314.21,515.87,1110.5 s,feat50,rf_sfm,none
+standard,elastic,314.51,517.62,1091.1 s,feat50,rf_sfm,none
+standard,knn,1279.52,1675.67,1086.5 s,feat50,rf_sfm,none
+standard,svr,2264.63,3254.95,1328.1 s,feat50,rf_sfm,none
+standard,rf,356.75,536.6,1343.8 s,feat50,rf_sfm,none
+standard,gbr,368.25,559.39,1153.4 s,feat50,rf_sfm,none
+standard,xgb,404.19,606.77,1099.9 s,feat50,rf_sfm,none
+standard,lgbm,409.08,597.76,1105.9 s,feat50,rf_sfm,none
+standard,cat,398.31,609.05,1129.6 s,feat50,rf_sfm,none
+robust,ridge,314.5,517.03,1102.8 s,feat50,rf_sfm,none
+robust,lasso,314.21,515.87,1109.2 s,feat50,rf_sfm,none
+robust,elastic,334.16,542.93,1096.5 s,feat50,rf_sfm,none
+robust,knn,1300.67,1700.66,1089.6 s,feat50,rf_sfm,none
+robust,svr,2288.71,3234.06,1330.5 s,feat50,rf_sfm,none
+robust,rf,356.75,536.64,1347.4 s,feat50,rf_sfm,none
+robust,gbr,368.31,559.5,1165.4 s,feat50,rf_sfm,none
+robust,xgb,404.37,606.92,1101.6 s,feat50,rf_sfm,none
+robust,lgbm,412.76,605.98,1103.8 s,feat50,rf_sfm,none
+none,ridge,5752.84,7212.92,0.1,env50,none,none
+none,lasso,5754.06,7214.84,786.7,env50,none,none
+none,elastic,5751.3,7210.77,38.9,env50,none,none
+none,knn,6231.04,7870.33,3.7,env50,none,none
+none,svr,6903.13,8951.62,366.7,env50,none,none
+none,rf,6289.04,8053.9,1273.6,env50,none,none
+none,gbr,6001.78,7579.69,223.9,env50,none,none
+none,xgb,6255.23,8033.53,10.5,env50,none,none
+none,lgbm,6235.06,8062.27,27.2,env50,none,none
+none,cat,6101.07,7816.91,68.2,env50,none,none
+standard,ridge,5740.98,7197.97,0.2,env50,none,none
+standard,lasso,5754.05,7214.83,794.7,env50,none,none
+standard,elastic,5691.12,7141.4,38.2,env50,none,none
+standard,knn,6380.98,8117.0,3.5,env50,none,none
+standard,svr,6243.13,7881.37,364.9,env50,none,none
+standard,rf,6308.44,8082.51,1189.3,env50,none,none
+standard,gbr,5986.38,7586.48,210.1,env50,none,none
+standard,xgb,6260.1,8050.8,11.3,env50,none,none
+standard,lgbm,6244.02,8076.83,28.6,env50,none,none
+standard,cat,6082.44,7809.35,70.2,env50,none,none
+robust,ridge,5701.43,7146.79,0.3,env50,none,none
+robust,lasso,5754.03,7214.81,793.6,env50,none,none
+robust,elastic,5555.13,6990.13,38.3,env50,none,none
+robust,knn,6371.29,8139.7,3.8,env50,none,none
+robust,svr,7215.1,8825.67,408.2,env50,none,none
+robust,rf,6312.8,8088.02,1187.5,env50,none,none
+robust,gbr,5984.65,7574.86,209.8,env50,none,none
+robust,xgb,6270.56,8058.14,11.4,env50,none,none
+robust,lgbm,6239.73,8061.13,29.1,env50,none,none
+robust,cat,6078.04,7786.54,68.2,env50,none,none
+yeo_john,ridge,5333.36,6688.75,4.4,env50,none,none
+yeo_john,lasso,5328.55,6692.38,788.4,env50,none,none
+yeo_john,elastic,5329.81,6682.69,41.9,env50,none,none
+yeo_john,knn,6258.8,7905.85,7.8,env50,none,none
+yeo_john,svr,6281.85,8041.65,468.4,env50,none,none
+yeo_john,rf,6283.38,8047.2,1255.6,env50,none,none
+yeo_john,gbr,5979.3,7570.17,229.6,env50,none,none
+yeo_john,xgb,6249.24,8021.4,14.6,env50,none,none
+yeo_john,lgbm,6198.82,7999.71,31.9,env50,none,none
+yeo_john,cat,6127.49,7864.53,70.7,env50,none,none
+quantile,ridge,5858.15,7357.56,1.5,env50,none,none
+quantile,lasso,5865.17,7373.54,790.3,env50,none,none
+quantile,elastic,5828.71,7293.78,38.8,env50,none,none
+quantile,knn,6153.02,7790.84,5.0,env50,none,none
+quantile,svr,6114.59,7852.81,371.4,env50,none,none
+quantile,rf,6282.36,8047.97,1254.0,env50,none,none
+quantile,gbr,5993.16,7570.13,222.5,env50,none,none
+quantile,xgb,6264.79,8037.83,11.9,env50,none,none
+quantile,lgbm,6222.64,8041.15,29.1,env50,none,none
+quantile,cat,6089.6,7814.23,67.9,env50,none,none
+none,ridge,5708.43,7134.65,0.2,env50,top20,none
+none,lasso,5709.07,7135.37,447.2,env50,top20,none
+none,elastic,5704.08,7129.01,21.9,env50,top20,none
+none,knn,6136.53,7893.35,3.2,env50,top20,none
+none,svr,6921.08,8942.52,406.1,env50,top20,none
+none,rf,6241.4,8069.38,810.7,env50,top20,none
+none,gbr,5971.12,7622.68,149.7,env50,top20,none
+none,xgb,6317.65,8185.94,10.6,env50,top20,none
+none,lgbm,6240.49,8093.95,26.9,env50,top20,none
+none,cat,6098.53,7913.08,62.6,env50,top20,none
+standard,ridge,5700.14,7123.59,0.2,env50,top20,none
+standard,lasso,5709.07,7135.36,471.1,env50,top20,none
+standard,elastic,5654.4,7067.39,21.2,env50,top20,none
+standard,knn,6589.9,8498.25,3.0,env50,top20,none
+standard,svr,6239.47,7766.8,326.7,env50,top20,none
+standard,rf,6246.5,8077.36,795.6,env50,top20,none
+standard,gbr,6010.58,7649.39,136.9,env50,top20,none
+standard,xgb,6293.09,8156.67,10.3,env50,top20,none
+standard,lgbm,6233.78,8079.51,26.9,env50,top20,none
+standard,cat,6083.6,7908.57,62.1,env50,top20,none
+robust,ridge,5670.53,7084.12,0.3,env50,top20,none
+robust,lasso,5709.06,7135.35,444.2,env50,top20,none
+robust,elastic,5533.18,6928.4,21.1,env50,top20,none
+robust,knn,6552.8,8468.59,3.3,env50,top20,none
+robust,svr,6931.07,8624.32,464.0,env50,top20,none
+robust,rf,6247.13,8079.93,778.0,env50,top20,none
+robust,gbr,6011.94,7652.88,141.0,env50,top20,none
+robust,xgb,6346.22,8217.56,10.9,env50,top20,none
+robust,lgbm,6304.69,8172.7,27.9,env50,top20,none
+robust,cat,6093.23,7910.33,63.9,env50,top20,none
+yeo_john,ridge,5387.49,6724.99,4.1,env50,top20,none
+none,ridge,6342.19,8143.86,0.3,env100,none,none
+none,lasso,6208.73,8017.04,195.6,env100,none,none
+none,elastic,6035.39,7657.27,8.2,env100,none,none
+none,knn,6223.42,7898.0,4.1,env100,none,none
+none,svr,6960.85,8934.59,473.2,env100,none,none
+none,rf,6227.2,7999.86,1376.1,env100,none,none
+none,gbr,5908.22,7489.47,303.7,env100,none,none
+none,xgb,6229.5,7999.59,9.6,env100,none,none
+none,lgbm,6308.66,8190.95,22.4,env100,none,none
+none,cat,6056.89,7765.53,58.8,env100,none,none
+standard,ridge,6043.85,7725.61,0.6,env100,none,none
+standard,lasso,6208.63,8016.88,198.0,env100,none,none
+standard,elastic,5966.35,7551.97,9.5,env100,none,none
+standard,knn,6519.74,8317.4,4.8,env100,none,none
+standard,svr,6257.04,7894.5,445.1,env100,none,none
+standard,rf,6256.81,8046.43,1243.0,env100,none,none
+standard,gbr,5889.33,7418.57,275.4,env100,none,none
+standard,xgb,6221.97,7979.57,9.4,env100,none,none
+standard,lgbm,6312.07,8164.3,19.5,env100,none,none
+standard,cat,6077.67,7789.91,46.5,env100,none,none
+robust,ridge,5948.01,7540.61,0.8,env100,none,none
+robust,lasso,6208.63,8016.83,194.9,env100,none,none
+robust,elastic,5858.6,7382.81,10.8,env100,none,none
+robust,knn,6535.31,8377.27,4.4,env100,none,none
+robust,svr,7404.78,9000.36,558.2,env100,none,none
+robust,rf,6253.15,8040.97,1301.7,env100,none,none
+robust,gbr,5949.54,7517.07,290.9,env100,none,none
+robust,xgb,6242.77,8002.8,10.0,env100,none,none
+robust,lgbm,6313.72,8182.85,18.8,env100,none,none
+robust,cat,6030.02,7753.61,47.2,env100,none,none
+yeo_john,ridge,5496.09,6975.26,7.4,env100,none,none
+yeo_john,lasso,5553.47,7034.53,199.0,env100,none,none
+yeo_john,elastic,5380.13,6747.09,14.2,env100,none,none
+yeo_john,knn,6362.05,8042.86,10.2,env100,none,none
+yeo_john,svr,6292.07,8080.27,540.8,env100,none,none
+yeo_john,rf,6226.28,7995.87,1344.3,env100,none,none
+yeo_john,gbr,5873.95,7424.45,308.6,env100,none,none
+yeo_john,xgb,6253.77,8019.28,15.4,env100,none,none
+yeo_john,lgbm,6282.82,8116.37,24.8,env100,none,none
+yeo_john,cat,6075.54,7797.94,54.3,env100,none,none
+quantile,ridge,6592.83,8416.52,3.9,env100,none,none
+quantile,lasso,6714.78,8651.47,195.1,env100,none,none
+quantile,elastic,6275.04,7901.26,11.7,env100,none,none
+quantile,knn,6215.94,7843.83,7.8,env100,none,none
+quantile,svr,6116.22,7876.79,419.2,env100,none,none
+quantile,rf,6226.06,8001.37,1361.6,env100,none,none
+quantile,gbr,5906.36,7490.01,305.4,env100,none,none
+quantile,xgb,6193.42,7938.48,12.9,env100,none,none
+quantile,lgbm,6300.05,8162.09,21.6,env100,none,none
+quantile,cat,6071.33,7794.93,48.7,env100,none,none
+none,ridge,6075.18,7680.39,0.2,env100,top20,none
+none,lasso,6068.7,7669.64,37.2,env100,top20,none
+none,elastic,5844.09,7400.5,1.9,env100,top20,none
+none,knn,6192.09,7889.17,2.3,env100,top20,none
+none,svr,6915.34,8922.68,221.6,env100,top20,none
+none,rf,6397.04,8245.83,363.6,env100,top20,none
+none,gbr,6088.98,7691.71,86.5,env100,top20,none
+none,xgb,6462.48,8303.21,6.9,env100,top20,none
+none,lgbm,6423.91,8227.28,10.6,env100,top20,none
+none,cat,6258.88,7985.3,34.6,env100,top20,none
+standard,ridge,6018.58,7574.98,0.4,env100,top20,none
+standard,lasso,6068.67,7669.6,37.9,env100,top20,none
+standard,elastic,5821.02,7341.82,2.1,env100,top20,none
+standard,knn,6591.56,8437.95,2.6,env100,top20,none
+standard,svr,6373.64,7808.2,214.4,env100,top20,none
+standard,rf,6391.05,8237.55,344.3,env100,top20,none
+standard,gbr,6051.39,7666.3,82.1,env100,top20,none
+standard,xgb,6460.43,8309.24,7.3,env100,top20,none
+standard,lgbm,6460.21,8287.36,11.0,env100,top20,none
+standard,cat,6258.88,8000.95,36.1,env100,top20,none
+robust,ridge,5927.48,7453.11,0.8,env100,top20,none
+robust,lasso,6068.64,7669.54,43.1,env100,top20,none
+robust,elastic,5796.69,7264.11,2.6,env100,top20,none
+robust,knn,6567.62,8413.21,3.2,env100,top20,none
+robust,svr,6297.08,7721.78,216.6,env100,top20,none
+robust,rf,6384.85,8229.03,349.3,env100,top20,none
+robust,gbr,6040.82,7665.37,83.7,env100,top20,none
+robust,xgb,6443.17,8281.87,7.6,env100,top20,none
+robust,lgbm,6393.06,8192.92,10.8,env100,top20,none
+robust,cat,6274.43,8019.03,34.8,env100,top20,none
+yeo_john,ridge,5410.27,6789.7,6.5,env100,top20,none
+yeo_john,lasso,5422.59,6819.39,44.7,env100,top20,none
+yeo_john,elastic,5385.8,6745.92,8.0,env100,top20,none
+yeo_john,knn,6607.02,8424.79,8.5,env100,top20,none
+yeo_john,svr,6463.6,8095.39,215.3,env100,top20,none
+yeo_john,rf,6355.61,8202.01,381.5,env100,top20,none
+yeo_john,gbr,6000.82,7641.29,92.8,env100,top20,none
+yeo_john,xgb,6429.63,8281.77,13.2,env100,top20,none
+yeo_john,lgbm,6434.53,8295.07,16.7,env100,top20,none
+yeo_john,cat,6297.02,8077.86,40.1,env100,top20,none
+quantile,ridge,6233.02,7872.65,3.9,env100,top20,none
+quantile,lasso,6290.01,8013.89,40.2,env100,top20,none
+quantile,elastic,6119.96,7681.56,5.5,env100,top20,none
+quantile,knn,6512.81,8346.47,6.0,env100,top20,none
+quantile,svr,6768.84,8406.33,216.2,env100,top20,none
+quantile,rf,6383.62,8212.03,377.7,env100,top20,none
+quantile,gbr,6207.78,7870.23,92.2,env100,top20,none
+quantile,xgb,6422.29,8202.83,10.6,env100,top20,none
+quantile,lgbm,6403.57,8242.36,15.5,env100,top20,none
+quantile,cat,6372.07,8169.01,37.5,env100,top20,none
+none,ridge,6278.82,8051.71,3651.4,env100,rf_sfm,none
+none,lasso,6190.73,7951.8,3720.4,env100,rf_sfm,none
+none,elastic,6093.04,7742.89,3637.2,env100,rf_sfm,none
+none,knn,6251.43,7929.67,3624.8,env100,rf_sfm,none
